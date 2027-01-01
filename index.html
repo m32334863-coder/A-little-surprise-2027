@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Dearest Cousins ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;1,400&family=Sacramento&family=Nunito+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: linear-gradient(145deg, #ffe4ef, #f7b4d0, #e879ad);
+  font-family: 'Nunito Sans', sans-serif;
+  color: #76264d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 18px;
+}
+
+#decor {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.heart {
+  position: absolute;
+  bottom: -35px;
+  color: #c52d70;
+  opacity: 0;
+  animation: rise linear infinite;
+}
+
+@keyframes rise {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+  15% { opacity: .65; }
+  85% { opacity: .5; }
+  100% {
+    transform: translateY(-110vh) rotate(35deg);
+    opacity: 0;
+  }
+}
+
+.sparkle {
+  position: absolute;
+  color: white;
+  animation: twinkle 2.5s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+  from { opacity: .2; transform: scale(.7); }
+  to { opacity: 1; transform: scale(1.3); }
+}
+
+.card {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 405px;
+  min-height: 570px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 36px 25px;
+  text-align: center;
+  background: rgba(255, 246, 250, .82);
+  border: 1px solid rgba(255,255,255,.9);
+  box-shadow: 0 15px 55px rgba(125, 28, 76, .18);
+  backdrop-filter: blur(12px);
+  animation: appear 1s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.small-title {
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #b43c72;
+  margin-bottom: 23px;
+}
+
+h1 {
+  font-family: 'Bodoni Moda', serif;
+  font-size: clamp(32px, 9vw, 43px);
+  line-height: 1.2;
+  font-weight: 500;
+  color: #8c2454;
+}
+
+.script {
+  font-family: 'Sacramento', cursive;
+  font-size: 37px;
+  color: #d04483;
+  margin: 12px 0;
+}
+
+.description {
+  font-size: 13px;
+  line-height: 1.9;
+  color: #80516a;
+  margin: 19px 0 26px;
+}
+
+button {
+  border: none;
+  background: linear-gradient(110deg, #c52d70, #ed79ac);
+  color: white;
+  padding: 13px 27px;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  box-shadow: 0 7px 18px rgba(170, 43, 100, .2);
+  transition: .3s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 23px rgba(170, 43, 100, .3);
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e7a1bf;
+  outline: none;
+  background: rgba(255,255,255,.75);
+  color: #76264d;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 14px;
+  text-align: center;
+  margin: 15px 0 20px;
+}
+
+input::placeholder {
+  color: #bd7898;
+}
+
+.screen {
+  display: none;
+}
+
+.screen.active {
+  display: block;
+  animation: appear .8s ease;
+}
+
+.line {
+  width: 55px;
+  height: 1px;
+  background: #d77ba4;
+  margin: 22px auto;
+}
+
+.dua {
+  font-size: 13px;
+  line-height: 2;
+  color: #78435f;
+  margin: 18px 0;
+}
+
+.signature {
+  font-family: 'Sacramento', cursive;
+  font-size: 34px;
+  color: #bd3675;
+  margin-top: 25px;
+}
+
+.loading-heart {
+  font-size: 38px;
+  animation: pulse 1s infinite alternate;
+  margin: 35px 0;
+}
+
+@keyframes pulse {
+  to { transform: scale(1.2); }
+}
+
+.footer {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #b36a8a;
+  margin-top: 30px;
+}
+
+@media(max-height: 700px) {
+  .card {
+    min-height: 0;
+    padding: 27px 22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="decor"></div>
+
+<main class="card">
+
+  <!-- HOME SCREEN -->
+  <section id="home" class="screen active">
+    <div class="small-title">A little wish, from the heart</div>
+
+    <h1>My Dearest<br>Cousins</h1>
+
+    <div class="script">Happy New Year 2027 ♡</div>
+
+    <div class="line"></div>
+
+    <p class="description">
+      A beautiful new chapter has begun.<br>
+      And I have a little something special<br>
+      waiting just for you...
+    </p>
+
+    <button onclick="showScreen('second')">
+      OPEN YOUR WISH ♡
+    </button>
+
+    <div class="footer">MADE WITH LOVE & PRAYERS</div>
+  </section>
+
+  <!-- NAME SCREEN -->
+  <section id="second" class="screen">
+    <div class="small-title">Before the surprise</div>
+
+    <h1>One Little<br>Question...</h1>
+
+    <div class="script">What should I call you?</div>
+
+    <p class="description">
+      This little message is specially made<br>
+      for someone very special in my family.
+    </p>
+
+    <input
+      type="text"
+      id="cousinName"
+      placeholder="Enter your name here..."
+      maxlength="30"
+    >
+
+    <button onclick="continueWish()">
+      REVEAL MY WISH ♡
+    </button>
+
+    <div class="footer">A LITTLE SURPRISE AWAITS</div>
+  </section>
+
+  <!-- LOADING SCREEN -->
+  <section id="loading" class="screen">
+    <div class="small-title">A moment of magic</div>
+
+    <h1>Just for You...</h1>
+
+    <div class="loading-heart">♡</div>
+
+    <p class="description">
+      Gathering beautiful wishes,<br>
+      heartfelt prayers and little blessings...
+    </p>
+
+    <div class="footer">PLEASE WAIT A LITTLE</div>
+  </section>
+
+  <!-- FINAL SCREEN -->
+  <section id="final" class="screen">
+    <div class="small-title">A message from my heart</div>
+
+    <h1>Dear <span id="finalName">Cousin</span>,</h1>
+
+    <div class="script">Welcome to 2027 ♡</div>
+
+    <div class="line"></div>
+
+    <p class="dua">
+      May Allah fill your days with happiness,<br>
+      your heart with peace and your life with endless blessings.
+
+      <br><br>
+
+      May every sincere prayer find its answer,<br>
+      every difficult moment become easier,<br>
+      and every beautiful dream find its way to reality.
+
+      <br><br>
+
+      May Allah protect you from every worry,<br>
+      guide you towards what is best,<br>
+      and keep you surrounded by love, kindness<br>
+      and countless reasons to smile.
+
+      <br><br>
+
+      Ameen, Sum Ameen. ♡
+    </p>
+
+    <div class="line"></div>
+
+    <p class="description">
+      No matter how much time passes,<br>
+      you'll always have a special place in my prayers.
+    </p>
+
+    <div class="signature">With Love, Mahnoor ♡</div>
+
+    <div class="footer">A NEW CHAPTER • 2027</div>
+
+    <br>
+
+    <button onclick="restart()">READ AGAIN ♡</button>
+  </section>
+
+</main>
+
+<script>
+const decor = document.getElementById("decor");
+
+const heartSymbols = ["♡", "♥", "ღ"];
+
+for (let i = 0; i < 25; i++) {
+  const heart = document.createElement("span");
+  heart.className = "heart";
+  heart.innerText = heartSymbols[i % heartSymbols.length];
+  heart.style.left = Math.random() * 100 + "%";
+  heart.style.fontSize = (12 + Math.random() * 17) + "px";
+  heart.style.animationDuration = (8 + Math.random() * 9) + "s";
+  heart.style.animationDelay = (Math.random() * 10) + "s";
+  decor.appendChild(heart);
+}
+
+for (let i = 0; i < 30; i++) {
+  const star = document.createElement("span");
+  star.className = "sparkle";
+  star.innerText = "✦";
+  star.style.left = Math.random() * 100 + "%";
+  star.style.top = Math.random() * 100 + "%";
+  star.style.fontSize = (5 + Math.random() * 9) + "px";
+  star.style.animationDelay = Math.random() * 3 + "s";
+  decor.appendChild(star);
+}
+
+function showScreen(id) {
+  document.querySelectorAll(".screen").forEach(screen => {
+    screen.classList.remove("active");
+  });
+
+  document.getElementById(id).classList.add("active");
+}
+
+function continueWish() {
+  const name = document.getElementById("cousinName").value.trim();
+
+  if (!name) {
+    alert("Please enter your name first ♡");
+    return;
+  }
+
+  document.getElementById("finalName").innerText = name;
+
+  showScreen("loading");
+
+  setTimeout(() => {
+    showScreen("final");
+  }, 2500);
+}
+
+function restart() {
+  document.getElementById("cousinName").value = "";
+  showScreen("home");
+}
+
+document.getElementById("cousinName").addEventListener("keydown", function(event) {
+  if (event.key === "Enter") {
+    continueWish();
+  }
+});
+</script>
+
+</body>
+</html>
